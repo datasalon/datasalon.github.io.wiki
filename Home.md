@@ -5,9 +5,10 @@
 ---------------------------------------
 
 **Wat en voor wie**
+
 Er beweegt veel rond data in de informatiesector en op het web: open data, linked data, metadata, data repositories, datastructuren, dataformaten, datasets, big data, …  De archief-, bibliotheek- en erfgoedsector is al lang voor het web gericht op het creëren en verzamelen van data om collecties zichtbaar, vindbaar en uitleenbaar te maken voor een zo ruim mogelijk publiek.
 
-Datasalon? Que?
+**Datasalon? Que?** 
 * .... een uit de hand gelopen vorm van lunch/bar/café-gesprekken tussen datanerds die graag in de toekomst kijken
 * .... geen hackers salon, maar wil zeker niet uitsluiten dat dit een gevolg kan zijn van de discussies 
 * .... een forum om IRL te discussiëren over data in de bibliotheek- archief- en erfgoedsector 
