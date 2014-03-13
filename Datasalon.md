@@ -1,1 +1,0 @@
-* [Datasalon 10](https://github.com/datasalon/datasalon.github.io/wiki/Datasalon-10)
