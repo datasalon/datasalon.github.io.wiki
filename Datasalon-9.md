@@ -1,5 +1,3 @@
-# Data Salon 9
-
 ## Datasalon goes Digital Dialogues
 
 Vrijdag 20 februari 2013 - in de [Faculteitsbibliotheek Letteren & Wijsbegeerte (Universiteit Gent)](http://www.flw.ugent.be/bibliotheek),  om 18:00
