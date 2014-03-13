@@ -1,10 +1,10 @@
-## Datasalon goes Digital Dialogues
+**Datasalon goes Digital Dialogues**
 
 Vrijdag 20 februari 2013 - in de [Faculteitsbibliotheek Letteren & Wijsbegeerte (Universiteit Gent)](http://www.flw.ugent.be/bibliotheek),  om 18:00
 
      tweets: #datasalon
 
-## Thema
+**Thema**
 
 Parallelsessie met  de live stream van de [MITH Digital Dialogues lunchlezing](http://mith.umd.edu/digitaldialogues/schedule/) van het [Maryland Institute for Technology in the Humanities (MITH)](http://mith.umd.edu/) 
 
@@ -16,7 +16,7 @@ Gevolgd door eigen korte presentaties over lopende projecten.
 
  
 
-## Aanwezigen
+**Deelnemers**
 
 1. Saskia Scheltjens
       twitter: [@saschel](https://twitter.com/saschel)
