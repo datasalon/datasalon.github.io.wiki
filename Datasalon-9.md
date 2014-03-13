@@ -14,7 +14,8 @@ Parallelsessie met  de live stream van de [MITH Digital Dialogues lunchlezing](h
 
 Gevolgd door eigen korte presentaties over lopende projecten.
 
- 
+---------------------------------------
+
 
 **Deelnemers**
 
