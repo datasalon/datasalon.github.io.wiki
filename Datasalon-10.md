@@ -8,7 +8,7 @@ Inschrijven is mogelijk door je naam toe te voegen aan de lijst met deelnemers h
  
 **Deelnemers**
 
-1. Patrick Hochstenbach
+1. *Patrick* *Hochstenbach*
 
       twitter: hochstenbach
 
