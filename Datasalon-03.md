@@ -33,6 +33,7 @@ onderwerp: [Worse Is Better] (http://www.slideshare.net/hochstenbach/data-salon-
 twitter: [@hochstenbach] (https://twitter.com/hochstenbach)
 
 
+
 2. Saskia Scheltjens
 
 onderwerp: coördinatie Datasalon
@@ -42,11 +43,13 @@ onderwerp: coördinatie Datasalon
 twitter: [@saschel] (http://twitter.com/saschel)
 
 
+
 3. [Lukas Koster] (http://commonplace.net/foaf.rdf#lk)
 
 onderwerp: [Concepts and relations] (http://datasalon.pbworks.com/f/swiftbox.ppt)
 
 twitter: [@lukask] (https://twitter.com/lukask) / [commonplace.net] (http://commonplace.net/)
+
 
 
 4. Bram Luyten 
@@ -57,11 +60,13 @@ onderwerp: LOVE: Large OAI-PMH Harvesters (like [OAISTER](http://www.oaister.org
 twitter: [@atmire] (https://twitter.com/atmire) en [@wave_watch] (https://twitter.com/wave_watch)
 
 
+
 5. Dries Moreels
 
 onderwerp: real-life linked data experimenten, update over [www.vti.be/travelogue] (http://www.vti.be/travelogue)
 
 skype: [driesmoreels] (http://skype/?name=driesmoreels)
+
 
 
 6. Valentijn Kint
@@ -73,11 +78,13 @@ blog: [vknt.be] (http://vknt.be/)
 linkedin: [valentijnkint] (http://www.linkedin.com/in/valentijnkint)
 
 
+
 7. Jef Malliet
 
 onderwerp: Waarom worden er zoveel boeken geschreven over web 2.0?
 
 twitter/blog/…:
+
 
 
 8. Marc Vangrieken
