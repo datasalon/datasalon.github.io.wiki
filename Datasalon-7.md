@@ -1,10 +1,10 @@
 Vrijdag 25 november 2011 - de Vooruit, Gent - 19.00 -23.00 
 
-    tweets:   [#datasalon](https://twitter.com/#%21/search/%23datasalon7%20OR%20%23datasalon)
+tweets:   [#datasalon](https://twitter.com/#%21/search/%23datasalon7%20OR%20%23datasalon)
 
-    blog: [een verslag](http://rcallewaert.be/2011/11/datasalon-7/)
+blog: [een verslag](http://rcallewaert.be/2011/11/datasalon-7/)
 
-    images: [datasalon7](http://www.flickr.com/photos/tags/datasalon7)
+images: [datasalon7](http://www.flickr.com/photos/tags/datasalon7)
 
 **Thema**
 
