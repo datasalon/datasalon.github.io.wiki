@@ -20,7 +20,7 @@ Geen. Ervaring leert dat de meeste deelnemers gewoon willen vertellen over proje
 
 2. Patrick Hochstenbach 
 
-     onderwerp: LibreCat - Lund, Bielefeld, Gent een Zwitsers zakmes & Open Source
+     onderwerp: [LibreCat - Lund, Bielefeld, Gent een Zwitsers zakmes & Open Source](http://sliwww.slideshare.net/hochstenbach/catmandu-librecat-project)
 
      twitter: [@hochstenbach](https://twitter.com/hochstenbach)
 
@@ -32,19 +32,19 @@ Geen. Ervaring leert dat de meeste deelnemers gewoon willen vertellen over proje
 
 4. Lukas Koster 
 
-      onderwerp: Library of Congress: A new Bibliographic Framework for the Digital Age, what is it?
+      onderwerp: [Library of Congress: A new Bibliographic Framework for the Digital Age, what is it?](http://sliwww.slideshare.net/lukask/library-of-congress-new-bibliographic-framework-what-is-it)
 
       twitter: [@lukask](https://twitter.com/lukask)
 
 5. Enno Meijers 
 
-      onderwerp: DBpedia Extraction Framework
+      onderwerp: [DBpedia Extraction Framework](http://www.slideshare.net/ennomeijers/presentatie-datasalon-gent)
 
       twitter: [@ennomeijers ](https://twitter.com/ennomeijers)
 
 6. Eva Simon 
 
-      onderwerp: R.I.P. Gemeenschappelijke OnderwerpsOntsluiting
+      onderwerp: [R.I.P. Gemeenschappelijke OnderwerpsOntsluiting](http://www.slideshare.net/Commissaresse/rip-goo)
 
       twitter: @commissaresse
 
