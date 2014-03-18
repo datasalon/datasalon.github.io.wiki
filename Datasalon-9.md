@@ -2,7 +2,7 @@
 
 Vrijdag 20 februari 2013 - in de [Faculteitsbibliotheek Letteren & Wijsbegeerte (Universiteit Gent)](http://www.flw.ugent.be/bibliotheek),  om 18:00
 
-     tweets: #datasalon
+tweets: [#datasalon] (https://twitter.com/#%21/search/%23datasalon7%20OR%20%23datasalon)
 
 **Thema**
 
