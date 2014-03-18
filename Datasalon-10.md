@@ -10,11 +10,11 @@ Inschrijven is mogelijk door je naam toe te voegen aan de lijst met deelnemers h
 
 1. **Patrick** **Hochstenbach**
 
-      twitter: hochstenbach
+      twitter: @hochstenbach
 
-2. **Voornaam** **Achternaam**
+2. **Saskia** **Scheltjens**
 
-      twitter: ................
+      twitter: @saschel
 
 3. **Voornaam** **Achternaam**
 
