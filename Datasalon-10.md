@@ -14,20 +14,20 @@ Inschrijven is mogelijk door je naam toe te voegen aan de lijst met deelnemers h
  
 **Deelnemers**
 
-1. **Patrick** **Hochstenbach**
-   twitter: [@hochstenbach](Http://www.twitter.com/hochstenbach)
+1. **Patrick** **Hochstenbach**   
+   twitter: [@hochstenbach](Http://www.twitter.com/hochstenbach)   
    bijdrage: ................
 
-2. **Saskia** **Scheltjens**
-   twitter: [@saschel](http://www.flickr.com/saschel)
+2. **Saskia** **Scheltjens**   
+   twitter: [@saschel](http://www.flickr.com/saschel)   
    bijdrage: ...............
 
-3. **Voornaam** **Achternaam**
-   twitter: ................
+3. **Voornaam** **Achternaam**   
+   twitter: ................   
    bijdrage: ...............
 
-4. **Voornaam** **Achternaam** 
-   twitter: ................
+4. **Voornaam** **Achternaam**    
+   twitter: ................    
    bijdrage: ...............
 
 5. **Voornaam** **Achternaam** 
