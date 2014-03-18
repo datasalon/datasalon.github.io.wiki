@@ -20,18 +20,23 @@ Gevolgd door eigen korte presentaties over lopende projecten.
 **Deelnemers**
 
 1. Saskia Scheltjens
+      
       twitter: [@saschel](https://twitter.com/saschel)
 
 2. Patrick Hochstenbach 
+
       twitter: [@hochstenbach](https://twitter.com/hochstenbach)
 
 3. Rosemie Callewaert 
+
       twitter: [@rcallewaert](https://twitter.com/rcallewaert)
 
 4. Johan Stapel 
+
       twitter: [@bibliohan](https://twitter.com/bibliohan)
 
 5. Enno Meijers
+
      twitter: [@ennomeijers ](https://twitter.com/ennomeijers)
 
 6. Klaar Leroy
