@@ -3,7 +3,7 @@
 **Locatie** 
 
 Library Lab 
-Faculteitsbibliotheek Letteren en Wijsbegeerte - Universiteit Gent
+Faculteitsbibliotheek Letteren en Wijsbegeerte - Universiteit Gent. 
 Rozier 44 (tegenover de Boekentoren) te Gent
 
 **Inschrijvingen**
