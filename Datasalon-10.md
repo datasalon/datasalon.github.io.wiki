@@ -1,4 +1,10 @@
-**Datasalon10** gaat door in de lente van 2014.
+**Datasalon10** gaat door op vrijdag 16 mei 2016 vanaf 19u. 
+
+**Locatie** 
+
+Library Lab 
+Faculteitsbibliotheek Letteren en Wijsbegeerte - Universiteit Gent
+Rozier 44 (tegenover de Boekentoren) te Gent
 
 **Inschrijvingen**
 
