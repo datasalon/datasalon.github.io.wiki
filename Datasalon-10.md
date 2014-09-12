@@ -1,4 +1,4 @@
-**Datasalon10** gaat door op vrijdag 26 september 2014 vanaf 19u
+**Datasalon10** gaat door op vrijdag 31 oktober 2014 vanaf 19u
 
 **Locatie** 
 
