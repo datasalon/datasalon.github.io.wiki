@@ -26,8 +26,8 @@ Inschrijven is mogelijk door je naam toe te voegen aan de lijst met deelnemers h
    twitter: [@katdroo] (http://twitter.com/katdroo)      
    bijdrage: ...............
 
-4. **Voornaam** **Achternaam**    
-   twitter: ................    
+4. **Mohamed** **Abdel**    
+   twitter: [@boniverful] (http://twitter.com/boniverful)    
    bijdrage: ...............
 
 5. **Voornaam** **Achternaam**    
