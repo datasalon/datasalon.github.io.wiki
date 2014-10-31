@@ -34,9 +34,9 @@ Inschrijven is mogelijk door je naam toe te voegen aan de lijst met deelnemers h
    twitter-account verwijderd    
    bijdrage: Linked Building Data
 
-6. **Voornaam** **Achternaam**    
-   twitter: ................    
-   bijdrage: ...............
+6. Ruben Verborgh    
+   twitter: [@RubenVerborgh] (http://twitter.com/RubenVerborgh)    
+   bijdrage: schaalbaar queryen van Linked Data
 
 7. **Voornaam** **Achternaam**   
    twitter: ................   
