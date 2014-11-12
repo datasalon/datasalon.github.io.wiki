@@ -34,4 +34,4 @@ Inschrijven is mogelijk door je naam toe te voegen aan de lijst met deelnemers h
 
 6. **Ruben Verborgh**  
    twitter: [@RubenVerborgh] (http://twitter.com/RubenVerborgh)    
-   bijdrage: schaalbaar queryen van Linked Data
+   bijdrage: [Schaalbaar queryen van Linked Data](http://www.slideshare.net/RubenVerborgh/querying-datasets-on-the-web-with-high-availability)
