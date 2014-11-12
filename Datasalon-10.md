@@ -16,42 +16,22 @@ Inschrijven is mogelijk door je naam toe te voegen aan de lijst met deelnemers h
 
 1. **Patrick** **Hochstenbach**   
    twitter: [@hochstenbach](Http://www.twitter.com/hochstenbach)   
-   bijdrage: ................
+   bijdrage: [Logistiek 2.0] (http://www.flw.ugent.be/file/1013)
 
 2. **Saskia** **Scheltjens**   
    twitter: [@saschel](http://www.flickr.com/saschel)   
-   bijdrage: ...............
+   bijdrage: [Neutrale seminarieruimtes - revisited] (http://www.slideshare.net/saschel/presentatie-neutrale-seminarieruimtes-datasalon5-20100618)
 
 3. **Katrien** **Deroo**   
-   twitter: [@katdroo] (http://twitter.com/katdroo)      
-   bijdrage: ...............
+   twitter: [@katdroo] (http://twitter.com/katdroo)     
 
 4. **Mohamed** **Abdel**    
    twitter: [@boniverful] (http://twitter.com/boniverful)    
-   bijdrage: ...............
 
 5. **Pieter** **Pauwels**    
    twitter-account verwijderd    
-   bijdrage: Linked Building Data
+   bijdrage: [Linked Building Data] (http://www.slideshare.net/pipauwel)
 
 6. **Ruben Verborgh**  
    twitter: [@RubenVerborgh] (http://twitter.com/RubenVerborgh)    
    bijdrage: schaalbaar queryen van Linked Data
-
-7. **Voornaam** **Achternaam**   
-   twitter: ................   
-   bijdrage: ...............
-
-8. **Voornaam** **Achternaam**    
-   twitter: ................   
-   bijdrage: ...............
-
-9. **Voornaam** **Achternaam**   
-   twitter: ................    
-   bijdrage: ...............
-
-10. **Voornaam** **Achternaam**   
-    twitter: ................    
-    bijdrage: ...............
-
-**tot max. 20 deelnemers**
