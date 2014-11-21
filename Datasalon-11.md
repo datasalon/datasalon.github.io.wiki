@@ -29,9 +29,9 @@ Inschrijven is mogelijk door je naam toe te voegen aan de lijst met deelnemers h
 4. **Mohamed** **Abdel**        
    bijdrage: Datavisualisatie
 
-5. **Voornaam** **Achternaam**    
-   twitter: ................    
-   bijdrage: ...............
+5. **Sandra** **Fauconnier**    
+   twitter: [@sanseveria] (http://twitter.com/sanseveria)    
+   bijdrage: Wikidata (http://www.wikidata.org)
 
 6. **Voornaam** **Achternaam**    
    twitter: ................    
