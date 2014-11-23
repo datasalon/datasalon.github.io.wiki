@@ -1,4 +1,7 @@
-**Datasalon 12** gaat door op vrijdag 19 december 2014 vanaf 19.00. 
+**Datasalon 12** gaat door op vrijdag 19 december 2014 vanaf 18.00. 
+
+**Eten!**
+Gratis eten en drank voor alle deelnemers. 
 
 **Locatie** 
 
