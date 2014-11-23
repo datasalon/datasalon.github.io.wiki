@@ -3,7 +3,7 @@ Wie overdag kan naar onze [Wikipedia Edit-a-thon](http://www.flw.ugent.be/biblio
 
 **Eten!**
 
-Om 18:00 is er gratis eten en drank voor alle deelnemers. Smoking hot chili-con-carne of een vegetarisch alternatief. 
+Om 18:00 is er gratis eten en drank voor alle deelnemers. 
 
 **Locatie** 
 
