@@ -26,7 +26,7 @@ Inschrijven is mogelijk door je naam toe te voegen aan de lijst met deelnemers h
 
 2. **Saskia** **Scheltjens**   
    twitter: [@saschel](http://www.flickr.com/saschel)   
-   bijdrage: raportage Wikipedia edit-a-thon vanuit bibliotheekperspectief
+   bijdrage: rapportage Wikipedia edit-a-thon vanuit bibliotheekperspectief
 
 3. **Katrien** **Deroo**   
    twitter: [@katdroo] (http://twitter.com/katdroo)      
