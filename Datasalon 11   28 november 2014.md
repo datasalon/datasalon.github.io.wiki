@@ -1,6 +1,8 @@
-**Datasalon 11** gaat door op vrijdag 28 november 2014 vanaf 18.00 *nieuw uur!*. Wie overdag kan naar onze [Wikipedia Edit-a-thon](http://www.flw.ugent.be/bibliotheek/librarylab) wil komen, schrijft zich daar ook best apart nog voor in.
+**Datasalon 11** gaat door op vrijdag 28 november 2014 vanaf 18.00 (*nieuw uur!*). 
+Wie overdag kan naar onze [Wikipedia Edit-a-thon](http://www.flw.ugent.be/bibliotheek/librarylab) wil komen, schrijft zich daar best apart nog voor in.
 
-**Nieuw: Eten!**
+**Eten!**
+
 Om 18:00 is er gratis eten en drank voor alle deelnemers. Smoking hot chili-con-carne of een vegetarisch alternatief. 
 
 **Locatie** 
