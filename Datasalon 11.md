@@ -39,9 +39,9 @@ Inschrijven is mogelijk door je naam toe te voegen aan de lijst met deelnemers h
    twitter: [@sanseveria] (http://twitter.com/sanseveria)    
    bijdrage: Wikidata (http://www.wikidata.org)
 
-6. **Voornaam** **Achternaam**    
-   twitter: ................    
-   bijdrage: ...............
+6. **Ruben** **Verborgh**    
+   twitter: [@RubenVerborgh](http://www.twitter.com/RubenVerborgh)     
+   bijdrage: live queryen van UGent's Biblio
 
 7. **Voornaam** **Achternaam**   
    twitter: ................   
