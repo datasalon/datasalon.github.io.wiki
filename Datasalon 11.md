@@ -43,9 +43,8 @@ Inschrijven is mogelijk door je naam toe te voegen aan de lijst met deelnemers h
    twitter: [@RubenVerborgh](http://www.twitter.com/RubenVerborgh)     
    bijdrage: live queryen van UGent's Biblio
 
-7. **Voornaam** **Achternaam**   
-   twitter: ................   
-   bijdrage: ...............
+7. **Geert** **Van Pamel**  
+   twitter: [@Geertivp] (https://twitter.com/Geertivp)  
 
 8. **Voornaam** **Achternaam**    
    twitter: ................   
