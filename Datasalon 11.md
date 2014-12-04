@@ -22,7 +22,7 @@ Inschrijven is mogelijk door je naam toe te voegen aan de lijst met deelnemers h
 
 1. **Patrick** **Hochstenbach**   
    twitter: [@hochstenbach](Http://www.twitter.com/hochstenbach)   
-   bijdrage: ................
+   bijdrage: Catmandu en LibreCat - [http://librecatproject.wordpress.com/](http://librecatproject.wordpress.com/)
 
 2. **Saskia** **Scheltjens**   
    twitter: [@saschel](http://www.flickr.com/saschel)   
@@ -30,7 +30,6 @@ Inschrijven is mogelijk door je naam toe te voegen aan de lijst met deelnemers h
 
 3. **Katrien** **Deroo**   
    twitter: [@katdroo] (http://twitter.com/katdroo)      
-   bijdrage: ...............
 
 4. **Mohamed** **Abdel**        
    bijdrage: Datavisualisatie
@@ -41,21 +40,11 @@ Inschrijven is mogelijk door je naam toe te voegen aan de lijst met deelnemers h
 
 6. **Ruben** **Verborgh**    
    twitter: [@RubenVerborgh](http://www.twitter.com/RubenVerborgh)     
-   bijdrage: live queryen van UGent's Biblio
+   bijdrage: live queryen van UGent's Biblio, [gender in DBPedia] (http://ruben.verborgh.org/blog/2014/11/30/distinguishing-between-frank-and-nancy/)
 
 7. **Geert** **Van Pamel**  
    twitter: [@Geertivp] (https://twitter.com/Geertivp)  
+   bijdrage: gebruik van GIS-data voor technische ondersteuning 
 
-8. **Voornaam** **Achternaam**    
-   twitter: ................   
-   bijdrage: ...............
-
-9. **Voornaam** **Achternaam**   
-   twitter: ................    
-   bijdrage: ...............
-
-10. **Voornaam** **Achternaam**   
-    twitter: ................    
-    bijdrage: ...............
-
-**tot max. 20 deelnemers**
+8. **Romaine**    
+   bijdrage: Wikidata
