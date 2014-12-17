@@ -87,11 +87,11 @@ Opgelet !! Voor #datasalon3 willen we graag werken met [Teamviewer] (http://www.
 
 
 
-8. Marc Vangrieken
+8. Deelnemer die anoniem wenst te blijven
 
    onderwerp: - 
 
-   twitter/blog/…: [@TheFSideofE] (http://twitter.com/TheFSideOfE)
-   linkedin: [marcvangriekendesignmatters] (http://www.linkedin.com/in/marcvangriekendesignmatters)
+   twitter/blog/…: ...
+   linkedin: ...
 
  
