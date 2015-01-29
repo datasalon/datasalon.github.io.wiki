@@ -1,4 +1,4 @@
-**Datasalon 12** gaat door op vrijdag 30 januari vanaf 18.00. 
+**Datasalon 12** gaat door op vrijdag 27 februari, vanaf 18.00. 
 
 **Eten!**
 Gratis eten en drank voor alle deelnemers. 
