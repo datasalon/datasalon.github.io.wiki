@@ -15,12 +15,10 @@ Inschrijven is mogelijk door je naam toe te voegen aan de lijst met deelnemers h
 **Deelnemers**
 
 1. **Patrick** **Hochstenbach**   
-   twitter: [@hochstenbach](Http://www.twitter.com/hochstenbach)   
-   bijdrage: Catmandu en LibreCat - [http://librecatproject.wordpress.com/](http://librecatproject.wordpress.com/)
+   twitter: [@hochstenbach](Http://www.twitter.com/hochstenbach) 
 
 2. **Saskia** **Scheltjens**   
    twitter: [@saschel](http://www.flickr.com/saschel)   
-   bijdrage: rapportage Wikipedia edit-a-thon vanuit bibliotheekperspectief
 
 3. **Katrien** **Deroo**   
    twitter: [@katdroo] (http://twitter.com/katdroo)      
