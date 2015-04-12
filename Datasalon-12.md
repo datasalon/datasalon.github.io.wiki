@@ -26,4 +26,6 @@ Inschrijven is mogelijk door je naam toe te voegen aan de lijst met deelnemers h
 4. **Jan** **Van Hee**
    twitter: [@jkvanhee] (http://twitter.com/jkvanhee)
 
-
+5. **Sophie** **Stradiot**   
+   twitter: [@SophieStradiot] (http://twitter.com/SophieStradiot)  
+   bijdrage: informeren via infographics
