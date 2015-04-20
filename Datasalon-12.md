@@ -40,11 +40,16 @@ Inschrijven is mogelijk door je naam toe te voegen aan de lijst met deelnemers h
  		 
 10. **Marischa** **Vindevogel**
 
-11. Claes An	 
-12. Haers Tim	 
-13. Jacquet Bart	 
-14. Moens Hannelore	 
-15. Tytgat Janna	 
-16. Van Gelder Evelyne	 
-17. Welvaert Sophie	
+11. **An** **Claes** 
 
+12. **Tim** **Haers** 
+
+13. **Bart** **Jacquet** 	
+ 
+14. **Hannelore** **Moens** 
+	 
+15. **Janna** **Tytgat** 
+	 
+16. **Evelyne** **Van Gelder** 	 
+
+17. **Sophie** **Welvaert** 	
