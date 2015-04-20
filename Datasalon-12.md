@@ -31,6 +31,7 @@ Inschrijven is mogelijk door je naam toe te voegen aan de lijst met deelnemers h
    bijdrage: informeren via infographics
 
 6. **Eva** **Simon** 
+   twitter: [@commissaresse] (http://twitter.com/commissaresse)
 
 7. **Bart** **De Pauw**
 
