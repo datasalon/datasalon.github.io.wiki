@@ -54,3 +54,5 @@ Inschrijven is mogelijk door je naam toe te voegen aan de lijst met deelnemers h
 16. **Evelyne** **Van Gelder** 	 
 
 17. **Sophie** **Welvaert** 	
+
+18. **Jan** **Lampaert**
