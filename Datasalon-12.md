@@ -32,5 +32,19 @@ Inschrijven is mogelijk door je naam toe te voegen aan de lijst met deelnemers h
 
 6. **Eva** **Simon** 
 
-7.  
+7. **Bart** **De Pauw**
+
+8. **Ellen** **Kint**
+
+9. **Christelle** **Van de Walle**
+ 		 
+10. **Marischa** **Vindevogel**
+
+11. Claes An	 
+Haers Tim	 
+Jacquet Bart	 
+Moens Hannelore	 
+Tytgat Janna	 
+Van Gelder Evelyne	 
+Welvaert Sophie	
 
