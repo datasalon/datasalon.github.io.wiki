@@ -29,3 +29,8 @@ Inschrijven is mogelijk door je naam toe te voegen aan de lijst met deelnemers h
 5. **Sophie** **Stradiot**   
    twitter: [@SophieStradiot] (http://twitter.com/SophieStradiot)  
    bijdrage: informeren via infographics
+
+6. **Eva** **Simon** 
+
+7.  
+
