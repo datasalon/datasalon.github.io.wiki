@@ -23,8 +23,8 @@ Inschrijven is mogelijk door je naam toe te voegen aan de lijst met deelnemers h
 3. **Katrien** **Deroo**   
    twitter: [@katdroo] (http://twitter.com/katdroo)      
 
-4. **Jan** **Van Hee** (verontschuldigd!)
-   twitter: [@jkvanhee] (http://twitter.com/jkvanhee)
+4. **Jan** **Steeman** 
+   twitter: [@JanSteeman] (http://twitter.com/JanSteeman)
 
 5. **Sophie** **Stradiot**   
    twitter: [@SophieStradiot] (http://twitter.com/SophieStradiot)  
