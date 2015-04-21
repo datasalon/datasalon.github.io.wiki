@@ -12,19 +12,20 @@ Inschrijven is mogelijk door je naam toe te voegen aan de lijst met deelnemers h
 
 **Programma**
 
-Programma? Nah. Een datasalon is geen eenrichtingsverkeer. We kiezen een thema en mensen die daar iets over willen vertellen doen dat. On the fly, of voorbereid met een presentatie. Of iets daar tussenin. Het gesprek en de dialoog, daar draait het om. 
+Programma? Nah. Een datasalon is geen eenrichtingsverkeer. We kiezen een thema en mensen die daar iets over willen vertellen doen dat. On the fly, of voorbereid met een presentatie. Of iets daar tussenin. Het gesprek en de dialoog, daar draait het om. Ook als je geen eigen bijdrage plant ben je van harte welkom. Maar dan verwachten we wel stil dat je actief mee discussieert en nadenkt en lacht en ...
 
 Thema van dit datasalon: **CATALOGRAFIE**
 
 Mogelijke onderwerpen: 
-* Hoe pak je een groot retrocatalografieproject aan? En - vooral - hoe hou je het vol en breng je het tot een goed einde?
 * Waarom zouden we nog metadatarecords aanmaken, beheren, rondpompen in systemen? Bestaat niet alles al lang op het internet? Waarom moeten bibliotheken zich daar nog mee bezig houden? 
+* Hoe pak je een retrocatalografieproject aan? En - vooral - hoe hou je het vol en breng je het tot een goed einde?
 * Wat is het verschil tussen een catalograaf en een applicatiebeheerder van een bibliotheeksysteem en waarom spreken deze mensen soms zo moeilijk met elkaar? 
 * Waarom is metadatabeheer nu nog altijd relevant, of niet? 
 * Wie was Sandford Berman? En wie Becky Yoose?
 * En wat heeft programmeren met catalograferen te maken?
 * Etc.. 
-* Etc..
+
+Als je op voorhand al een onderwerp in gedachte hebt, dan is het misschien handig om dit als bijdrage bij je naam hieronder te vermelden. Maar het hóeft niet. 
 
 ---------------------------------------
  
