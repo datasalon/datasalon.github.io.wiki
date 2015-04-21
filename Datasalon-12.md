@@ -19,12 +19,14 @@ Inschrijven is mogelijk door je naam toe te voegen aan de lijst met deelnemers h
 
 2. **Saskia** **Scheltjens**   
    twitter: [@saschel](http://www.flickr.com/saschel)   
+   bijdrage: Hoe maak je een nieuwe faculteitsbibliotheek. En waarom?
 
 3. **Katrien** **Deroo**   
    twitter: [@katdroo] (http://twitter.com/katdroo)      
 
 4. **Jan** **Steeman** 
    twitter: [@JanSteeman] (http://twitter.com/JanSteeman)
+   bijdrage:
 
 5. **Sophie** **Stradiot**   
    twitter: [@SophieStradiot] (http://twitter.com/SophieStradiot)  
