@@ -16,7 +16,7 @@ Programma? Nah. Een datasalon is geen eenrichtingsverkeer. We kiezen een thema e
 
 Thema van dit datasalon: CATALOGRAFIE
 
-_Waarom zouden we nog metadatarecords aanmaken, beheren, rondpompen in systemen? Bestaat niet alles al lang op het internet. Waarom moeten bibliotheken zich daar nog mee bezig houden? Wat is het verschil tussen een catalograaf en een aplicatiebeheerder van een bibliotheeksysteem? Waarom spreken deze mensen soms zo moeilijk met elkaar? Waarom is dit werk nu nog altijd relevant? Of niet? Wie was Sandford Berman? En wie Becky Yoose? _
+*Waarom zouden we nog metadatarecords aanmaken, beheren, rondpompen in systemen? Bestaat niet alles al lang op het internet. Waarom moeten bibliotheken zich daar nog mee bezig houden? Wat is het verschil tussen een catalograaf en een aplicatiebeheerder van een bibliotheeksysteem? Waarom spreken deze mensen soms zo moeilijk met elkaar? Waarom is dit werk nu nog altijd relevant? Of niet? Wie was Sandford Berman? En wie Becky Yoose?* 
 
 ---------------------------------------
  
