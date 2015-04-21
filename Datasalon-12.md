@@ -25,8 +25,8 @@ Inschrijven is mogelijk door je naam toe te voegen aan de lijst met deelnemers h
    twitter: [@katdroo] (http://twitter.com/katdroo)      
 
 4. **Jan** **Steeman**   
-   twitter: [@JanSteeman] (http://twitter.com/JanSteeman)
-   bijdrage:
+   twitter: [@JanSteeman] (http://twitter.com/JanSteeman)  
+   bijdrage: 
 
 5. **Sophie** **Stradiot**   
    twitter: [@SophieStradiot] (http://twitter.com/SophieStradiot)  
