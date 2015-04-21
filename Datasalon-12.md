@@ -10,6 +10,13 @@ Rozier 44 (tegenover de Boekentoren) te Gent (België)
 
 Inschrijven is mogelijk door je naam toe te voegen aan de lijst met deelnemers hieronder. Er is doorgaans plaats voor max. 20 aanwezigen. Wegens herhaalde spam wordt er gevraagd om een github account aan te maken (als je daar nog niet over beschikt). Voeg je vervolgens toe aan de github wiki door op 'edit page' te klikken. Als de lijst vol is, dan kan je je naam op de reservelijst zetten. De organisatoren contacteren je indien er een plaats vrijkomt.
 
+**Programma**
+
+Programma? Nah. Een datasalon is geen eenrichtingsverkeer. We kiezen een thema en mensen die daar iets over willen vertellen doen dat. On the fly, of voorbereid met een presentatie. Of iets daar tussenin. Het gesprek en de dialoog, daar draait het om. 
+
+Thema van dit datasalon: CATALOGRAFIE
+Waarom zouden we nog metadatarecords aanmaken, beheren, rondpompen in systemen? Bestaat niet alles al lang op het internet. Waarom moeten bibliotheken zich daar nog mee bezig houden? Wat is het verschil tussen een catalograaf en een aplicatiebeheerder van een bibliotheeksysteem? Waarom spreken deze mensen soms zo moeilijk met elkaar? Waarom is dit werk nu nog altijd relevant? Of niet? Wie was Sandford Berman? En wie Becky Yoose? 
+
 ---------------------------------------
  
 **Deelnemers**
