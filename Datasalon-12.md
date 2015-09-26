@@ -1,4 +1,4 @@
-**Datasalon 12** gaat door op donderdag 23 april vanaf 18:15. 
+**Datasalon 12** ging door op donderdag 23 april vanaf 18:15. 
 
 **Locatie** 
 
