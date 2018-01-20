@@ -7,9 +7,9 @@ de Winkelhaak - House of C
 
 **Programma**
 
-Programma? Nah. Een datasalon is geen eenrichtingsverkeer. We kiezen een thema en mensen die daar iets over willen vertellen doen dat. On the fly, of voorbereid met een presentatie. Of iets daar tussenin. Het gesprek en de dialoog, daar draait het om. Ook als je geen eigen bijdrage plant ben je van harte welkom. Maar dan verwachten we wel stil dat je actief mee discussieert en nadenkt en lacht en ...
+Programma? Nah. Een datasalon is geen eenrichtingsverkeer. We kiezen een thema en mensen die daar iets over willen vertellen doen dat. On the fly, of voorbereid met een presentatie. Of iets daar tussenin. Het gesprek en de dialoog, daar draait het om. Ook als je geen eigen bijdrage plant ben je van harte welkom. Maar dan verwachten we wel dat je actief mee discussieert en nadenkt en lacht en ...
 
-Thema van dit datasalon: **HET UUR VAN DE PRUTSER (in honour of T&B)**
+Thema van dit datasalon: **HET UUR VAN DE PRUTSER**
 
 Mogelijke onderwerpen: 
 * Wat is je favoriete tool?
