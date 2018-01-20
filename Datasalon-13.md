@@ -1,4 +1,4 @@
-**Datasalon 13**  op donderdag 25 januari 2018 om 19:00. 
+**Datasalon 13**  op donderdag 25 januari 2018 om 18:00. 
 
 **Locatie** 
 
@@ -33,7 +33,7 @@ Als je op voorhand al een onderwerp in gedachten hebt, dan is het misschien hand
 1. **Henk** **Vanstappen**   
    linked: (https://www.linkedin.com/in/henkvanstappen/) 
 
-2. **Saskia** **Scheltjens**
+2. **Saskia** **Scheltjens**   
    linked: (https://www.linkedin.com/in/saskiascheltjens/)
 
 3.       
