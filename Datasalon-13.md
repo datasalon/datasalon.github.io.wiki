@@ -4,6 +4,7 @@
 
 de Winkelhaak - House of C
 (http://www.winkelhaak.be)
+Antwerpen, vlák bij het Centraal Station
 
 **Programma**
 
