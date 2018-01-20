@@ -1,4 +1,4 @@
-**Datasalon 13**  op donderdag 25 januari 2018 om 18:00. 
+**Datasalon 13**  op donderdag ..... om 18:00. 
 
 **Locatie** 
 
