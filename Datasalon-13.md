@@ -9,7 +9,7 @@ de Winkelhaak - House of C
 
 Programma? Nah. Een datasalon is geen eenrichtingsverkeer. We kiezen een thema en mensen die daar iets over willen vertellen doen dat. On the fly, of voorbereid met een presentatie. Of iets daar tussenin. Het gesprek en de dialoog, daar draait het om. Ook als je geen eigen bijdrage plant ben je van harte welkom. Maar dan verwachten we wel dat je actief mee discussieert en nadenkt en lacht en ...
 
-Thema van dit datasalon: **HET UUR VAN DE PRUTSER**
+Thema van dit datasalon: **HET UUR VAN DE PRUTSER (*)**
 
 We zijn natuurlijk allemaal professionals die hun informatie/data/whatever-beroep serieus nemen en hun instrumentarium tot in de puntjes beheersen, maar toch: soms begeven we ons op glad ijs en gaan we aan de slag met tools die we niet goed kennen. De doe-het-zelver in ons komt naar boven, en als het meevalt blijkt dat nog te lukken ook. In zo'n geval wil je de nieuwe ervaring delen met je medemens, en daarvoor is Datasalon 13 het perfecte platform: toon je favoriete DIY tool of presenteer een project waar je buiten je comfortzone ging. En vooral: leer van wat anderen je te vertellen hebben. 
 
