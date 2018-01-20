@@ -3,8 +3,7 @@
 **Locatie** 
 
 de Winkelhaak - House of C
-(http://www.winkelhaak.be)
-Antwerpen, vlák bij het Centraal Station
+(http://www.winkelhaak.be) in Antwerpen, vlák bij het Centraal Station
 
 **Programma**
 
